@@ -11,6 +11,9 @@
 #ifndef BSP_H
 #define BSP_H
 
+#include <stdio.h>
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
 #include <stdint.h>
 #include <stdbool.h>
 #include "esp_err.h"
