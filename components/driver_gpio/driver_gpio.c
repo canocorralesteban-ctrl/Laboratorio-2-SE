@@ -144,7 +144,6 @@ esp_err_t gpio_write(uint8_t num, bool state)
         else
             GPIO_REGS->out1_w1tc = _BIT(num - 32);
     }
-
     return ESP_OK;
 }
 
