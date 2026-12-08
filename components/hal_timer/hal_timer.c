@@ -5,6 +5,7 @@
  * @authors: Esteban Cano, Paulina Cabriales
  * @date: 25/Octubre/2026
  * @descripcion: Se conectan el hal y el driver de timer
+ * @brief: Capa HAL del timer: convierte ms a us y llama al driver
  */
 
 #include "hal_timer.h"
